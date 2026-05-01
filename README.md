@@ -4,7 +4,7 @@
 👉 https://idriss6539.shinyapps.io/tarification-sante-collective/
 
 ## 🎯 Objectif
-Développer un modèle actuariel permettant d’estimer le coût moyen d’un groupe d’assurés et de déterminer une prime adaptée en assurance santé collective
+Développer un outil actuariel permettant d’estimer le coût moyen d’un groupe d’assurés et de déterminer une prime adaptée en assurance santé collective
 
 ## ⚙️ Modèle
 - GLM (loi Gamma avec lien log)
